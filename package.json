@@ -2,21 +2,19 @@
   "name": "typescript",
   "version": "1.0.0",
   "description": "",
-  "main": "main.cjs",
   "type": "module",
   "scripts": {
-    "build": "tsc",
-    "start": "electron .",
-    "dev": "tsc && electron .",
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview",
     "test": "echo \"Error: no test specified\" && exit 1"
   },
   "keywords": [],
   "author": "",
   "license": "ISC",
   "devDependencies": {
-    "@types/electron": "^1.6.10",
     "@types/node": "^20.0.0",
-    "electron": "^25.0.0",
-    "typescript": "^5.0.0"
+    "typescript": "^5.0.0",
+    "vite": "^8.0.11"
   }
 }
